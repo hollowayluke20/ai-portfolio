@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-01T18:05:14.461878Z",
+  "generated_at": "2026-12-02T11:16:10.254376Z",
   "source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "etf_sleeve": [
     "SPY",
@@ -34,7 +34,6 @@
     "ADSK",
     "AEE",
     "AEP",
-    "AES",
     "AFL",
     "AGG",
     "AIG",
@@ -299,7 +298,6 @@
     "KMI",
     "KO",
     "KR",
-    "KVUE",
     "L",
     "LDOS",
     "LEN",
@@ -373,6 +371,7 @@
     "O",
     "ODFL",
     "OKE",
+    "OKTA",
     "OMC",
     "ON",
     "ORCL",
@@ -567,10 +566,6 @@
     "AMD": {
       "name": "Advanced Micro Devices",
       "sector": "Information Technology"
-    },
-    "AES": {
-      "name": "AES Corporation",
-      "sector": "Utilities"
     },
     "AFL": {
       "name": "Aflac",
@@ -1616,10 +1611,6 @@
       "name": "JPMorgan Chase",
       "sector": "Financials"
     },
-    "KVUE": {
-      "name": "Kenvue",
-      "sector": "Consumer Staples"
-    },
     "KDP": {
       "name": "Keurig Dr Pepper",
       "sector": "Consumer Staples"
@@ -1927,6 +1918,10 @@
     "OXY": {
       "name": "Occidental Petroleum",
       "sector": "Energy"
+    },
+    "OKTA": {
+      "name": "Okta, Inc.",
+      "sector": "Information Technology"
     },
     "ODFL": {
       "name": "Old Dominion",
@@ -2613,5 +2608,10 @@
       "sector": "Commodity"
     }
   },
-  "dropped": []
+  "dropped": [
+    {
+      "ticker": "AES",
+      "reason": "not in Alpaca assets"
+    }
+  ]
 }
