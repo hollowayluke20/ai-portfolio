@@ -632,6 +632,14 @@
       "benchmark_price": null,
       "benchmark_return_pct": null,
       "cash": 30339.66
+    },
+    {
+      "date": "2026-12-24",
+      "portfolio_value": 92267.8,
+      "portfolio_return_pct": null,
+      "benchmark_price": null,
+      "benchmark_return_pct": null,
+      "cash": 30339.66
     }
   ]
 }
