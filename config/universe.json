@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T11:16:10.254376Z",
+  "generated_at": "2027-01-01T20:27:18.319875Z",
   "source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "etf_sleeve": [
     "SPY",
@@ -61,7 +61,6 @@
     "APO",
     "APP",
     "APTV",
-    "ARE",
     "ARES",
     "ATO",
     "AVGO",
@@ -308,6 +307,7 @@
     "LITE",
     "LLY",
     "LMT",
+    "LNG",
     "LNT",
     "LOW",
     "LRCX",
@@ -334,7 +334,6 @@
     "MMM",
     "MNST",
     "MO",
-    "MOS",
     "MPC",
     "MPWR",
     "MRK",
@@ -417,8 +416,10 @@
     "REGN",
     "RF",
     "RJF",
+    "RKT",
     "RL",
     "RMD",
+    "ROIV",
     "ROK",
     "ROL",
     "ROP",
@@ -434,6 +435,7 @@
     "SKYD",
     "SLB",
     "SMCI",
+    "SN",
     "SNA",
     "SNDK",
     "SNPS",
@@ -457,7 +459,6 @@
     "T",
     "TDG",
     "TDY",
-    "TECH",
     "TEL",
     "TER",
     "TFC",
@@ -590,10 +591,6 @@
     "ALB": {
       "name": "Albemarle Corporation",
       "sector": "Materials"
-    },
-    "ARE": {
-      "name": "Alexandria Real Estate Equities",
-      "sector": "Real Estate"
     },
     "ALGN": {
       "name": "Align Technology",
@@ -783,10 +780,6 @@
       "name": "Best Buy",
       "sector": "Consumer Discretionary"
     },
-    "TECH": {
-      "name": "Bio-Techne",
-      "sector": "Health Care"
-    },
     "BIIB": {
       "name": "Biogen",
       "sector": "Health Care"
@@ -930,6 +923,10 @@
     "CHTR": {
       "name": "Charter Communications",
       "sector": "Communication Services"
+    },
+    "LNG": {
+      "name": "Cheniere Energy",
+      "sector": "Energy"
     },
     "CVX": {
       "name": "Chevron Corporation",
@@ -1823,10 +1820,6 @@
       "name": "Morgan Stanley",
       "sector": "Financials"
     },
-    "MOS": {
-      "name": "Mosaic Company (The)",
-      "sector": "Materials"
-    },
     "MSI": {
       "name": "Motorola Solutions",
       "sector": "Information Technology"
@@ -2111,9 +2104,17 @@
       "name": "Robinhood Markets",
       "sector": "Financials"
     },
+    "RKT": {
+      "name": "Rocket Companies",
+      "sector": "Financials"
+    },
     "ROK": {
       "name": "Rockwell Automation",
       "sector": "Industrials"
+    },
+    "ROIV": {
+      "name": "Roivant Sciences",
+      "sector": "Health Care"
     },
     "ROL": {
       "name": "Rollins, Inc.",
@@ -2166,6 +2167,10 @@
     "NOW": {
       "name": "ServiceNow",
       "sector": "Information Technology"
+    },
+    "SN": {
+      "name": "SharkNinja",
+      "sector": "Consumer Discretionary"
     },
     "SHW": {
       "name": "Sherwin-Williams",
@@ -2608,10 +2613,5 @@
       "sector": "Commodity"
     }
   },
-  "dropped": [
-    {
-      "ticker": "AES",
-      "reason": "not in Alpaca assets"
-    }
-  ]
+  "dropped": []
 }
